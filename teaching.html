@@ -1,59 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A list of teaching experience and subjects taught by Dr. Aida Mehrad.">
-    <meta name="keywords" content="Aida Mehrad, teaching, professor, lecturer, Human Resource Management, Leadership, Organizational Behavior, Work Psychology, Research Methodology">
-    <title>Dr. Aida Mehrad | Teaching</title>
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io_pic/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io_pic/favicon-16x16.png">
-    <link rel="manifest" href="images/site.webmanifest">
-    
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teaching and supervision | Dr. Aida Mehrad</title>
+  <meta name="description" content="Courses taught and theses supervised by Dr. Aida Mehrad at universities and business schools in Spain and abroad.">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io_pic/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io_pic/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght,FLAR,VOLM@300..700,0..100,0..100&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/site.js"></script>
 </head>
-<body>
-    <header class="main-header">
-        <nav class="navbar">
-            <a href="index.html" class="logo">Dr. Aida Mehrad</a>
-            <button class="menu-toggle" aria-label="Toggle navigation">
-                &#9776;
-            </button>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="teaching.html">Teaching & Supervisory</a></li>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="books.html">Books</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <button id="theme-toggle" class="theme-toggle">
-                <span class="theme-icon">&#9728;</span>
-            </button>
-        </nav>
-    </header>
-
-  <main class="container">
-        <h1 class="page-title section-title">Teaching Experience</h1>
-        <div id="teaching-grid" class="teaching-grid-container">
-            <!-- Teaching cards will be dynamically inserted here by JavaScript -->
-        </div>
-        <section id="supervisory-section" class="content-section">
-                <h1 class="page-title section-title">Supervisory Experience</h1>
-                <div id="supervisory-grid" class="supervisory-grid-container">
-                    <!-- Supervisory cards will be dynamically inserted here by JavaScript -->
-                </div>
-            </section>
-    </main>
-
-    <footer class="main-footer">
-        <p>&copy; 2025 Dr. Aida Mehrad. All Rights Reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
-    <script src="teaching.js"></script>
-    <script src="supervisory.js"></script>
+<body data-view="teaching">
+  <a href="#main" class="skip" data-t="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="index.html">Aida Mehrad</a>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="nav"><b data-t="menu">Menu</b><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="about.html" data-t="nav.about">About</a>
+        <a href="research.html" data-t="nav.research">Research</a>
+        <a href="teaching.html" aria-current="page" data-t="nav.teaching">Teaching</a>
+        <a href="books.html" data-t="nav.books">Books</a>
+        <a href="contact.html" data-t="nav.contact">Contact</a>
+        <div class="lang"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button></div>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="wrap head"><h1 data-t="teaching.h1">Teaching and supervision</h1><p data-t="teaching.lead">More than 15 years of teaching psychology, leadership and research methods, in Barcelona and online around the world.</p></div>
+    <div class="wrap">
+      <ul id="now" data-live></ul>
+      <section class="facts"><h2 data-t="sup.h">Thesis supervision</h2><ul id="sup"></ul></section>
+      <section><h2 class="sub" data-t="past.h">Earlier posts</h2><ul id="past"></ul></section>
+    </div>
+    <div class="band"></div>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <a class="mail" href="mailto:mehrad.aida@gmail.com">mehrad.aida@gmail.com</a>
+      <ul><li><a href="https://scholar.google.com/citations?user=jsvgmmIAAAAJ&amp;hl=es" target="_blank" rel="noopener">Google Scholar</a></li><li><a href="https://orcid.org/0000-0003-4364-5709" target="_blank" rel="noopener">ORCID</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=57875824400" target="_blank" rel="noopener">Scopus</a></li><li><a href="https://www.researchgate.net/profile/Aida_Mehrad" target="_blank" rel="noopener">ResearchGate</a></li><li><a href="https://www.linkedin.com/in/aidamehrad" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+      <small>© 2026 Dr. Aida Mehrad, Barcelona</small>
+    </div>
+  </footer>
 </body>
 </html>
