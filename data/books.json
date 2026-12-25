@@ -7,7 +7,7 @@
   "language": "en",
   "authors": "Mehrad, A., & Chakraborty, A.",
   "publisher": "Eminsphere",
-  "cover": "",
+  "cover": "images/generative-ai-authenticity.jpg",
   "url": "https://www.eminsphere.com/books/generative-ai-student-work-authenticity",
   "kind": "book"
  },
@@ -19,19 +19,19 @@
   "language": "en",
   "authors": "Kulshreshtha, A., & Mehrad, A.",
   "publisher": "Eminsphere",
-  "cover": "",
+  "cover": "images/ai-driven-supply-chains.jpg",
   "url": "https://www.eminsphere.com/books/ai-driven-supply-chains",
   "kind": "book"
  },
  {
   "id": "b8",
-  "title": "Human-Centric Organization",
+  "title": "Human-Centric Organizations",
   "subtitle": "Leadership, Diversity, and Behavioral Insights for Performance",
   "year": 2026,
   "language": "en",
   "authors": "Koričan Lajtman, M., Mehrad, A., Zhang Bencharit, L., Aman-Ullah Alvi, A., Ahmed, U., & Ahmed, A. (Eds.)",
   "publisher": "GBP Publications",
-  "cover": "",
+  "cover": "images/human-centric-organizations.jpg",
   "url": "https://doi.org/10.64054/9798186640608",
   "kind": "book"
  },
@@ -55,7 +55,7 @@
   "language": "en",
   "authors": "Mehrad, A.",
   "publisher": "In Evaluation of Personality Traits. IntechOpen",
-  "cover": "",
+  "cover": "images/evaluation-of-personality-traits.jpg",
   "url": "https://doi.org/10.5772/intechopen.1017173",
   "kind": "chapter"
  },
@@ -66,7 +66,7 @@
   "language": "en",
   "authors": "Mehrad, A., Korican Lajtman, M., & Aman-Ullah, A.",
   "publisher": "GBP Publications",
-  "cover": "",
+  "cover": "images/integrating-hrm.jpg",
   "url": "https://doi.org/10.64054/9798270587185",
   "id": "b7",
   "kind": "book"

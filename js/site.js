@@ -23,7 +23,7 @@ const views = {
     const [P, B, T] = await Promise.all(['publications', 'books', 'teaching'].map(load));
     $$('[data-count]').forEach(e => { e.textContent = papers(P.filter(p => p.topic === e.dataset.count).length); });
     $('#latest').innerHTML = P.slice(0, 3).map(p => `<li>${paper(p)}</li>`).join('');
-    $('#shelf').innerHTML = B.filter(b => b.cover).map(b => `<a href="books.html"><img src="${esc(b.cover)}" alt="${esc(b.title)}"></a>`).join('');
+    $('#shelf').innerHTML = B.filter(b => b.cover && b.kind !== 'chapter').slice(0, 6).map(b => `<a href="books.html"><img src="${esc(b.cover)}" alt="${esc(b.title)}"></a>`).join('');
     $$('#shelf img').forEach(i => { const f = () => i.parentNode.style.setProperty('--w', i.naturalWidth / i.naturalHeight / .7); i.complete ? f() : i.addEventListener('load', f); });
     const now = T.filter(t => !t.to).map(t => esc(t.university.replace(/ \(.*\)$/, '')));
     $('#schools').textContent = '';
