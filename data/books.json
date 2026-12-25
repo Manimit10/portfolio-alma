@@ -8,7 +8,7 @@
   "authors": "Mehrad, A., & Chakraborty, A.",
   "publisher": "Eminsphere",
   "cover": "",
-  "url": "",
+  "url": "https://www.eminsphere.com/books/generative-ai-student-work-authenticity",
   "kind": "book"
  },
  {
@@ -20,7 +20,7 @@
   "authors": "Kulshreshtha, A., & Mehrad, A.",
   "publisher": "Eminsphere",
   "cover": "",
-  "url": "",
+  "url": "https://www.eminsphere.com/books/ai-driven-supply-chains",
   "kind": "book"
  },
  {
@@ -88,12 +88,13 @@
   "subtitle": "",
   "year": 2020,
   "language": "fa",
-  "authors": "Mehrad, A., & Tahriri Zangeneh, M. H.",
+  "authors": "Sadigh, M. R.",
   "publisher": "Azmonyar Pooya, Tehran",
   "cover": "images/stress.jpg",
   "url": "https://www.ketabrah.ir/%DA%A9%D8%AA%D8%A7%D8%A8-%D8%B1%D8%A7%D9%87%DA%A9%D8%A7%D8%B1%D9%87%D8%A7%DB%8C-%D9%85%D8%AF%DB%8C%D8%B1%DB%8C%D8%AA-%D8%A7%D8%B3%D8%AA%D8%B1%D8%B3-%D9%88-%D8%AF%D8%B1%D8%AF/book/59294",
   "id": "b5",
-  "kind": "book"
+  "kind": "book",
+  "translators": "Mehrad, A., & Tahriri Zangeneh, M. H."
  },
  {
   "title": "Ascendant Manager, Pioneer Management",

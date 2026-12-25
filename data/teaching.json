@@ -7,7 +7,10 @@
   "country": "Spain",
   "format": "",
   "to": null,
-  "subjects": [],
+  "subjects": [
+   "Supply Chain & Logistics",
+   "Efficiency in Business Operations"
+  ],
   "supervision": "",
   "from": 2026
  },
@@ -19,7 +22,10 @@
   "country": "United Kingdom",
   "format": "",
   "to": null,
-  "subjects": [],
+  "subjects": [
+   "Global Business & Strategy",
+   "Developing Leadership & Management"
+  ],
   "supervision": "",
   "from": 2026
  },
@@ -31,7 +37,9 @@
   "country": "United Kingdom",
   "format": "",
   "to": null,
-  "subjects": [],
+  "subjects": [
+   "Human Resource Management & Organizational Behaviour"
+  ],
   "supervision": "",
   "from": 2025
  },
