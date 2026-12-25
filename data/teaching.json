@@ -1,0 +1,280 @@
+[
+ {
+  "id": "t20",
+  "university": "ESEI International Business School Barcelona",
+  "url": "",
+  "logo": "",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [],
+  "supervision": "",
+  "from": 2026
+ },
+ {
+  "id": "t21",
+  "university": "University of Derby",
+  "url": "",
+  "logo": "",
+  "country": "United Kingdom",
+  "format": "",
+  "to": null,
+  "subjects": [],
+  "supervision": "",
+  "from": 2026
+ },
+ {
+  "id": "t22",
+  "university": "Coventry University",
+  "url": "",
+  "logo": "",
+  "country": "United Kingdom",
+  "format": "",
+  "to": null,
+  "subjects": [],
+  "supervision": "",
+  "from": 2025
+ },
+ {
+  "id": "t5",
+  "university": "University American College Skopje",
+  "url": "https://uacs.edu.mk",
+  "logo": "images/other-logos/skopje.png",
+  "country": "North Macedonia",
+  "format": "visiting",
+  "to": 2025,
+  "subjects": [
+   "Psychology of Communication"
+  ],
+  "supervision": "",
+  "from": 2025
+ },
+ {
+  "id": "t6",
+  "university": "National Academy Dubai",
+  "url": "https://naisedu.com/",
+  "logo": "images/other-logos/HR-LOGO.png",
+  "country": "United Arab Emirates",
+  "format": "online",
+  "to": null,
+  "subjects": [
+   "Counselling Psychology"
+  ],
+  "supervision": "",
+  "from": 2025
+ },
+ {
+  "id": "t3",
+  "university": "EU Business School",
+  "url": "https://www.euruni.edu",
+  "logo": "images/other-logos/fb_Empty.png",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [
+   "Innovation in Business",
+   "Entrepreneurship & Business Development",
+   "Responsible Management"
+  ],
+  "supervision": "Bachelor and Master",
+  "from": 2024
+ },
+ {
+  "id": "t7",
+  "university": "Birchwood University",
+  "url": "https://www.birchwoodu.org/",
+  "logo": "images/other-logos/brichwood-logo.png",
+  "country": "USA",
+  "format": "online",
+  "to": null,
+  "subjects": [
+   "Organizational Change Management and Work Psychology"
+  ],
+  "supervision": "",
+  "from": 2024
+ },
+ {
+  "id": "t8",
+  "university": "Careerera (Doctorate of Business Administration by EIMT)",
+  "url": "https://www.careerera.com",
+  "logo": "images/other-logos/carrera-logo.png",
+  "country": "USA",
+  "format": "online",
+  "to": null,
+  "subjects": [
+   "Research Methodology"
+  ],
+  "supervision": "DBA",
+  "from": 2024
+ },
+ {
+  "id": "t9",
+  "university": "Western State University (WSU)",
+  "url": "",
+  "logo": "images/other-logos/wsu-logo.png",
+  "country": "USA",
+  "format": "online",
+  "to": null,
+  "subjects": [
+   "Research Methodology",
+   "Child Psychology",
+   "Biological Foundation of Psychology"
+  ],
+  "supervision": "",
+  "from": 2024
+ },
+ {
+  "id": "t12",
+  "university": "CamEd Business School",
+  "url": "https://cam-ed.edu.kh",
+  "logo": "images/other-logos/CamEd_Logo.png",
+  "country": "Cambodia",
+  "format": "visiting",
+  "to": 2025,
+  "subjects": [
+   "Team Psychology"
+  ],
+  "supervision": "",
+  "from": 2024
+ },
+ {
+  "id": "t2",
+  "university": "ESERP Business & Law School",
+  "url": "https://es.eserp.com",
+  "logo": "images/other-logos/eserp-logo.png",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [
+   "International Marketing",
+   "International Negotiation",
+   "Games Theory: Market Behavior",
+   "Corporate and Institutional Public Relations"
+  ],
+  "supervision": "Master",
+  "from": 2023
+ },
+ {
+  "id": "t1",
+  "university": "Universitat Internacional de Catalunya (UIC Barcelona)",
+  "url": "https://www.uic.es",
+  "logo": "images/other-logos/UIC_Logo.png",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [
+   "Business Psychology",
+   "Psychology: Analysis of Behaviour, Attitudes and Learning Difficulties"
+  ],
+  "supervision": "",
+  "from": 2022
+ },
+ {
+  "id": "t4",
+  "university": "United International Business Schools (UIBS)",
+  "url": "https://www.uibs.org",
+  "logo": "images/other-logos/uibs-logo.png",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [
+   "Personnel Recruitment and Selection",
+   "Consumer Behaviour",
+   "Crisis Management",
+   "Organizational Behavior",
+   "Human Resource Management and HR Psychology",
+   "Social Science Methods",
+   "Personnel Training and Development",
+   "Coaching",
+   "Human Resource Management and Organizational Behavior",
+   "Global Leadership Styles"
+  ],
+  "supervision": "Master and DBA",
+  "from": 2022
+ },
+ {
+  "id": "t10",
+  "university": "The Institute for Study Abroad (IFSA)",
+  "url": "https://www.ifsa-butler.org",
+  "logo": "images/other-logos/ifsa-logo.png",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [
+   "Social Psychology"
+  ],
+  "supervision": "",
+  "from": 2022
+ },
+ {
+  "id": "t11",
+  "university": "Barcelona Executive Business School (BEBS)",
+  "url": "https://www.bebs.org",
+  "logo": "images/other-logos/bebs-logo.png",
+  "country": "Spain",
+  "format": "",
+  "to": null,
+  "subjects": [
+   "Leadership and Human Resource Management",
+   "Strategic Management in Human Resource"
+  ],
+  "supervision": "Master",
+  "from": 2021
+ },
+ {
+  "id": "t13",
+  "university": "Castelldefels School of Social Sciences (C3S)",
+  "url": "https://www.csss.es",
+  "logo": "images/other-logos/c3s-logo.png",
+  "country": "Spain",
+  "format": "",
+  "to": 2026,
+  "subjects": [
+   "Research and Academic Writing",
+   "Business Environment",
+   "Introduction to Business Communication",
+   "Academic and Professional Development",
+   "Project Management",
+   "Human Resource Management",
+   "Strategic Marketing",
+   "Customer Relationship Management",
+   "Operations Management",
+   "Marketing Management",
+   "Planning, Controlling and Leading a Project",
+   "International Organizational Behavior",
+   "Leadership and People Management",
+   "Business Research Project",
+   "Sustainable Business Practices",
+   "Health and Social Care Leadership",
+   "Leading Change in Health and Social Care",
+   "Research Methodology",
+   "Sustainable Operations Management",
+   "Strategic Management",
+   "Strategic Leadership",
+   "International Tourism Policy and Development",
+   "Leadership and Human Resource Management",
+   "Process Management",
+   "Leadership and Team Management",
+   "Strategic Management in HR",
+   "Procurement Risk & Contract Management"
+  ],
+  "supervision": "",
+  "from": 2018
+ },
+ {
+  "id": "t14",
+  "university": "Global Humanistic University (GHU)",
+  "url": "https://www.ghu.edu.ai",
+  "logo": "images/other-logos/ghu-logo.png",
+  "country": "Anguilla",
+  "format": "online",
+  "to": 2024,
+  "subjects": [
+   "Process Management",
+   "Leadership and Management",
+   "Leadership and Team Management"
+  ],
+  "supervision": "",
+  "from": 2018
+ }
+]

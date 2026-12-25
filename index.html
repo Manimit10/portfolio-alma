@@ -1,109 +1,86 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Official portfolio of Dr. Aida Mehrad, an Associate Professor and Industrial and Organizational Psychologist.">
-    <meta name="keywords" content="Aida Mehrad, Industrial and Organizational Psychology, Leadership, Conflict Management, Researcher, Psychologist, Barcelona, Academic, Professor">
-    <title>Dr. Aida Mehrad | Home</title>
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io_pic/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon_io_pic/favicon-16x16.png">
-    <link rel="manifest" href="images/site.webmanifest">
-
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dr. Aida Mehrad, organizational and social psychologist</title>
+  <meta name="description" content="Dr. Aida Mehrad is an industrial, organizational and social psychologist in Barcelona. Associate professor, researcher, journal editor and thesis supervisor.">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/favicon_io_pic/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon_io_pic/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Commissioner:wght,FLAR,VOLM@300..700,0..100,0..100&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="js/site.js"></script>
 </head>
-<body>
-    <header class="main-header">
-        <nav class="navbar">
-            <a href="index.html" class="logo">Dr. Aida Mehrad</a>
-            <button class="menu-toggle" aria-label="Toggle navigation">
-                &#9776;
-            </button>
-            <ul class="nav-links">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="teaching.html">Teaching & Supervisory</a></li>
-                <li><a href="research.html">Research</a></li>
-                <li><a href="books.html">Books</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-            <button id="theme-toggle" class="theme-toggle">
-                <span class="theme-icon">&#9728;</span>
-            </button>
-        </nav>
-    </header>
+<body class="home" data-view="home">
+  <a href="#main" class="skip" data-t="skip">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="name" href="index.html">Aida Mehrad</a>
+      <button type="button" class="burger" aria-expanded="false" aria-controls="nav"><b data-t="menu">Menu</b><span></span></button>
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="about.html" data-t="nav.about">About</a>
+        <a href="research.html" data-t="nav.research">Research</a>
+        <a href="teaching.html" data-t="nav.teaching">Teaching</a>
+        <a href="books.html" data-t="nav.books">Books</a>
+        <a href="contact.html" data-t="nav.contact">Contact</a>
+        <div class="lang"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button></div>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
 
-    <main class="container">
-        <section id="hero" class="hero-section">
-            <div class="hero-content">
-                <h1 class="hero-title">Dr. Aida Mehrad</h1>
-                <h2 class="hero-subtitle">Associate Professor, Researcher, Industrial and Organizational Psychologist</h2>
-                <p class="hero-description">
-                    Doctorates (PhDs) in Organizational and Industrial Psychology, as well as Social Psychology, along with a Master's degree in General Psychology.<br> Specialist in Conflict Management Styles, Leadership Styles, Organizational Support, Work Engagement, Job Satisfaction, Emotional Intelligence, Personality Factors, Self Efficiency, Job Burnout , Human Behavior, Organizational Behavior, Team Psychology.
-                </p>
-                <div class="hero-buttons">
-                    <a href="teaching.html" class="btn btn-primary">Learn More</a>
-                    <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
-                </div>
-            </div>
-            <div class="hero-image">
-                <img src="images/profile-pic.jpg" alt="Placeholder image of Aida Mehrad" class="profile-pic">
-            </div>
-        </section>
-
-        <section id="highlights" class="highlights-section">
-            <h2 class="section-title">Professional Highlights</h2>
-            <div class="highlight-grid">
-                <div class="highlight-item">
-                    <h3>Teaching Experience</h3>
-                    <p>Teaching experience in Leadership, Human Resource Management, Team Psychology, etc.</p>
-                    <a href="teaching.html" class="btn-link">View Teaching Experience &rarr;</a>
-                </div>
-                <div class="highlight-item">
-                    <h3>Published Research</h3>
-                    <p>Published more than 70 research papers on organizational behavior, leadership, and management in scientific journals and at international conferences.</p>
-                    <a href="research.html" class="btn-link">View Publications &rarr;</a>
-                </div>
-                <div class="highlight-item">
-                    <h3>Academic Leadership</h3>
-                    <p>A decade of experience in leading academic departments in higher education institutions.</p>
-                    <a href="about.html#academic-positions" class="btn-link">View Academic Positions &rarr;</a>
-                </div>
-                <div class="highlight-item">
-                    <h3>Authored Books</h3>
-                    <p>Author and editor of six motivational and organizational behavior.</p>
-                    <a href="books.html" class="btn-link">View Books &rarr;</a>
-                </div>
-            </div>
-        </section>
-         <section id="education" class="content-section">
-            <h2 class="section-title">Education</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <h3>Ph.D. in Health and Sport Psychology</h3>
-                    <p><strong>Universitat Autònoma de Barcelona (UAB)</strong></p>
-                    <p>Focused on Industrial and Organizational Behavior - Leadership Styles, Staff Well-being, and Work Engagement.</p>
-                </div>
-                <div class="timeline-item">
-                    <h3>Ph.D. in Social Psychology</h3>
-                    <p><strong>University Putra Malaysia (UPM)</strong></p>
-                    <p>Focused on organizational Behavior, Personality traits, Emotional Intelligence, and Job Satisfaction.</p>
-                </div>
-                <div class="timeline-item">
-                    <h3>M.A., in General Psychology</h3>
-                    
-                    <p>Focused on Organizational Behavior, Conflict Management, Prevent Job Exhaustion, and Self Efficiency.</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="main-footer">
-        <p>&copy; 2025 Dr. Aida Mehrad. All Rights Reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <h1>Dr. Aida<br>Mehrad</h1>
+          <p class="role" data-t="role1">Industrial, organizational and social psychologist</p>
+          <p class="role" data-t="role2">Associate professor, researcher, journal editor and thesis supervisor in Barcelona</p>
+          <div class="go"><a class="btn" href="contact.html" data-t="cta.contact">Contact Dr. Mehrad</a><a href="research.html" data-t="cta.research">Browse the research</a></div>
+        </div>
+        <div class="rings"><svg viewBox="0 0 960 960" aria-hidden="true"></svg><img src="images/profile-pic.jpg" width="280" height="280" alt="Dr. Aida Mehrad in academic dress"></div><p class="cap"></p>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap split">
+        <div><h2 data-t="org.h">Research that organizations can use</h2><p data-t="org.p">Dr. Mehrad studies people at work: who leads them, what wears them down and what makes them stay. These are the subjects she has published on most for employers and managers.</p></div>
+        <ul class="topics">
+          <li><a href="research.html#leadership"><span class="big" data-t="topic.leadership">Leadership and management</span><span class="n" data-count="leadership"></span><span class="soft" data-t="about.leadership">How the way people lead shapes engagement, support and change.</span></a></li>
+          <li><a href="research.html#conflict"><span class="big" data-t="topic.conflict">Conflict and burnout</span><span class="n" data-count="conflict"></span><span class="soft" data-t="about.conflict">How managers handle disagreement, and what exhausts them.</span></a></li>
+          <li><a href="research.html#satisfaction"><span class="big" data-t="topic.satisfaction">Satisfaction and motivation at work</span><span class="n" data-count="satisfaction"></span><span class="soft" data-t="about.satisfaction">What pay, supervision, recognition and colleagues do for the people in a job.</span></a></li>
+          <li><a href="research.html#personality"><span class="big" data-t="topic.personality">Personality and emotional intelligence</span><span class="n" data-count="personality"></span><span class="soft" data-t="about.personality">Why the same workplace suits one person and not another.</span></a></li>
+        </ul>
+      </div>
+    </section>
+    <section class="band latest">
+      <div class="wrap">
+        <h2 data-t="latest.h">Latest papers</h2>
+        <ul class="grid" id="latest" data-live></ul>
+        <a class="more" href="research.html" data-t="latest.all">See all the papers</a>
+      </div>
+    </section>
+    <section class="band speak">
+      <div class="wrap split">
+        <div><h2 data-t="speak.h">A keynote speaker on people and work</h2><p data-t="speak.p">Since 2024 she has given the keynote at nine international conferences.</p><a class="btn" href="contact.html" data-t="speak.cta">Invite her to speak</a></div>
+        <ul class="events"><li><span class="soft" data-t="ev0">Jul 2026</span><span>14th International Conference on Recent Trends in Computing (ICRTC)</span></li><li><span class="soft" data-t="ev1">May 2026</span><span>International Conference on Computer Science, Education, Medical and Business (ICCEMB)</span></li><li><span class="soft" data-t="ev4">Sep 2025</span><span>International Conference on Psychology, Language and Teaching (ICPLT)</span></li><li><span class="soft" data-t="ev5">Jun 2025</span><span>International Conference on Applied Psychology (ICOAP)</span></li><li><span class="soft" data-t="ev7">Sep 2024</span><span>International Conference on Psychology, Cognitive, Education and Behavioral Sciences (ICPCEBS)</span></li><li><span></span><a href="about.html#speaking" data-t="speak.all">All nine conferences</a></li></ul>
+      </div>
+    </section>
+    <section class="band">
+      <div class="wrap">
+        <div class="split"><div><h2 data-t="books.h">Books for work and for life</h2></div><div><p data-t="books.p">In English she writes for scholars and managers, most recently about AI at work. Her Persian books are for anyone who wants to handle stress, conflict and everyday life a little better.</p><a class="more" href="books.html" data-t="books.all">See all the books</a></div></div>
+        <div class="shelf" id="shelf" data-live></div>
+      </div>
+    </section>
+    <section class="band teach">
+      <div class="wrap"><p class="schools" id="schools" data-live></p><a class="more" href="teaching.html" data-t="teach.all">See courses and supervision</a></div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <a class="mail" href="mailto:mehrad.aida@gmail.com">mehrad.aida@gmail.com</a>
+      <ul><li><a href="https://scholar.google.com/citations?user=jsvgmmIAAAAJ&amp;hl=es" target="_blank" rel="noopener">Google Scholar</a></li><li><a href="https://orcid.org/0000-0003-4364-5709" target="_blank" rel="noopener">ORCID</a></li><li><a href="https://www.scopus.com/authid/detail.uri?authorId=57875824400" target="_blank" rel="noopener">Scopus</a></li><li><a href="https://www.researchgate.net/profile/Aida_Mehrad" target="_blank" rel="noopener">ResearchGate</a></li><li><a href="https://www.linkedin.com/in/aidamehrad" target="_blank" rel="noopener">LinkedIn</a></li></ul>
+      <small>© 2026 Dr. Aida Mehrad, Barcelona</small>
+    </div>
+  </footer>
 </body>
 </html>
